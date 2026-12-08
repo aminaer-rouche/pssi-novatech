@@ -70,4 +70,4 @@ Rédaction d'une **Politique de Sécurité des Systèmes d'Information (PSSI)** 
 
 ## 👤 Auteur
 
-*Ton nom* – projet réalisé dans le cadre de ma formation.
+Amina ER-ROUCHE – projet réalisé dans le cadre de ma formation.
